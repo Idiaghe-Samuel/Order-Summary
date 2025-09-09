@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Libre Franklin", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+  background-image: url("./images/pattern-background-desktop.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: hsl(225, 100%, 94%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: 0px -17rem;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: white;
+  width: fit-content;
+  height: 37rem;
+  border-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 20px 40px 0px hsl(224, 23%, 55%);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.illustration-hero {
+  width: 25rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.section-1 p {
+  width: 20rem;
+  text-align: center;
+}
+
+.section-2 {
+  width: 21rem;
+  background-color: hsl(225, 100%, 98%);
+  padding: 15px 14px;
+  border-radius: 20px;
+}
+
+.paymentBtn {
+  padding: 14px 5.4rem;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  background-color: hsl(245, 75%, 52%);
+  color: white;
+  font-size: 17px;
+  box-shadow: 0px 10px 10px 0px hsl(224, 23%, 55%);
+  cursor: pointer;
+}
+
+.paymentBtn:hover {
+  background-color: hsl(245, 92%, 66%);
+}
+h2 {
+  color: hsl(223, 47%, 23%);
+}
+
+h3 {
+  color: hsl(223, 47%, 23%);
+}
+
+a {
+  color: hsl(245, 75%, 52%);
+  font-weight: bold;
+}
+
+a:hover {
+  color: hsl(245, 92%, 66%);
+  cursor: pointer;
+}
+
+.cancel {
+  color: hsl(224, 23%, 55%);
+  font-weight: bold;
+}
+
+.cancel:hover {
+  color: hsl(223, 47%, 23%);
+  cursor: pointer;
+}
+
+@media screen and (min-width: 340px) and (max-width: 700px) {
+  body {
+    background-image: url("./images/pattern-background-mobile.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: hsl(225, 100%, 94%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: 0px -17rem;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  .card {
+    background-color: white;
+    width: fit-content;
+    height: 36rem;
+    border-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 20px 40px 0px hsl(224, 23%, 55%);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .illustration-hero {
+    width: 22rem;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .section-1 p {
+    width: 20rem;
+    text-align: center;
+  }
+
+  .section-2 {
+    width: 19rem;
+    background-color: hsl(225, 100%, 98%);
+    padding: 15px 14px;
+    border-radius: 20px;
+  }
+
+  .paymentBtn {
+    padding: 14px 4.2rem;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    font-size: 17px;
+    box-shadow: 0px 10px 10px 0px hsl(224, 23%, 55%);
+  }
+
+  .cancel {
+    color: hsl(224, 23%, 55%);
+    font-weight: bold;
+  }
+
+  .plans {
+    padding-left: 5px;
+  }
+  h3 {
+    font-size: 16px;
+  }
+
+  .plans p {
+    font-size: 13px;
+  }
+}

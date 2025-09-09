@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+    <title>Order Summary</title>
+  </head>
+  <body>
+    <div class="card">
+      <div>
+        <img class="illustration-hero" style="border-top-left-radius: 15px; border-top-right-radius: 15px;" src="./images/illustration-hero.svg" alt="" />
+      </div>
+
+      <main>
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+          "
+          class="section-1"
+        >
+          <h2>Order Summary</h2>
+          <p style="color: hsl(224, 23%, 55%);">
+            You can now listen to millions of songs, audiobooks, and podcasts on
+            any device anywhere you like!
+          </p>
+        </div>
+
+        <div
+          class="section-2"
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+          "
+        >
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <div><img src="./images/icon-music.svg" alt="" /></div>
+            <div class="plans">
+              <h3>Annual Plan</h3>
+              <p>$59.99/year</p>
+            </div>
+          </div>
+          <div>
+            <a href="#">Change</a>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 30px;">
+          <button class="paymentBtn">
+            Proceed to Payment
+          </button>
+
+          <p class="cancel">
+            Cancel Order
+          </p>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
